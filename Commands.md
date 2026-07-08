@@ -16,6 +16,9 @@ The channel will appear in the *Events* category and be auto-sorted by date rela
 **Example usage**
 ```
 !create may 4 star wars marathon
+
+or
+
 !create may-4-star-wars-marathon
 ```
 
@@ -35,6 +38,9 @@ All posts in that channel will persist, only the name will change.
 **Example usage**
 ```
 !rename july 4 sound bath -> july 5 hearing test
+
+or
+
 !rename july-4-sound-bath -> july-5-hearing-test
 ```
 
