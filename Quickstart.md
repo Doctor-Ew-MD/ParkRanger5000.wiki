@@ -16,3 +16,5 @@ You can **RENAME** an existing event channel with the _!rename_ command:
 !rename july 4 sound bath -> july 5 hearing test
 !rename july-4-sound-bath -> july-5-hearing-test
 ```
+
+---
