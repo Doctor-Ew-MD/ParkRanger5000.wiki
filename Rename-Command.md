@@ -1,3 +1,5 @@
+### Commands
+
 ## `!rename <old channel name> -> <new channel name>`
 
 Allows a member to rename an existing event channel. 
