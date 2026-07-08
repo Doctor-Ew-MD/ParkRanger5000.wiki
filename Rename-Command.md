@@ -1,4 +1,4 @@
-### `!rename <old channel name> -> <new channel name>`
+## `!rename <old channel name> -> <new channel name>`
 
 Allows a member to rename an existing event channel. 
 All posts in that channel will persist, only the name will change.
