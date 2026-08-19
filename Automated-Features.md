@@ -1,0 +1,3 @@
+PR5k has a nightly, automated task which will move "expired" event channels to the most recent "Past Event" category, and then sort the channels by date. This helps the Park Rangers maintain visibility of upcoming and recent events, and archives past events for taking a trip down memory lane.
+
+In addition, the verification process for new members is now a crowd-managed feature. When a new member introduces themselves in the "introduction" channel, they no longer need to wait for a Park Ranger to verify them (i.e., grant them the "Verified" role, giving them access to the entire server). Now when at least 5 verified members react/emote to the new member's post, PR5k will remove their "Unverified" role and give them the "Verified" role.
